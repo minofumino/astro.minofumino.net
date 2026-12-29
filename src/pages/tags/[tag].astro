@@ -20,7 +20,7 @@ const { posts } = Astro.props;
 ---
 <BaseLayout pageTitle={`Posts: ${tag}`}>
   <div class="article-list">
-    <h2>「{tag}」のタグが付いた記事({posts.length}件)</h2>
+    <h2>「{tag}」のタグが付いた記事 ({posts.length}件)</h2>
     {posts.map((post) => (
       <BlogPost url={`/posts/${post.id}`}
         title={post.data.title}

@@ -7,7 +7,7 @@ const posts = await getPublishedPosts();
 ---
 <BaseLayout pageTitle="Posts">
     <div class="article-list">
-      <h2>記事一覧（{posts.length}件）</h2>
+      <h2>記事一覧 ({posts.length}件)</h2>
       {posts.map((post) => (
         <BlogPost url={`/posts/${post.id}`}
           title={post.data.title}
