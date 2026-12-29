@@ -37,7 +37,7 @@ const recentPosts = (await getPublishedPosts()).slice(0, 3); // 最新3件
     <div class="article-list">
         <h2>最近の記事</h2>
         {recentPosts.map((post) => (
-          <BlogPost url={`/posts/${post.slug}`}
+          <BlogPost url={`/posts/${post.id}`}
             title={post.data.title}
             pubDate={post.data.pubDate}
             description={post.data.description} />
