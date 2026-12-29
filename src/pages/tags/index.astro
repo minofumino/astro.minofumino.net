@@ -8,7 +8,7 @@ const tags = getTagCounts(await getPublishedPosts());
     <div class="article-list">
         <h2>タグ一覧</h2>
         <div class="tag">
-            {tags.map(({ tag, count }) => <a href={`/tags/${tag}`}>{tag}（{count}）</a>)}
+            {tags.map(({ tag, count }) => <a href={`/tags/${tag}`}>{tag} ({count})</a>)}
         </div>
     </div>
 
